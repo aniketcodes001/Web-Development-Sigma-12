@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+    <style>
+        body {
+            background-color: #414141;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        label { display: block; margin-top: 10px; }
+        input { padding: 6px; margin-top: 4px; width: 250px; }
+        button { margin-top: 12px; padding: 8px 12px; }
+    </style>
+</head>
+<body>
+    <h1>Forms in html</h1>
+
+    <form action="url" method="get" accept-charset="UTF-8" autocomplete="off">
+        <label for="fname">First Name</label>
+        <input type="text" placeholder="first name" 
+        name="fname" value="hitesh" id="fname">
+        <input type="week" name="" id="">
+        <input type="reset" value="reset">
+        <select name="editor" id="">
+            <option value="vscode">vscode</option>
+            <option value="sublime">sublime</option>
+        </select>
+        <input list="editor" name="editor">
+        <datalist id="editor">
+            <option value="vscode">vscode</option>
+
+        </datalist>
+        <input type="hidden" name="">
+
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>
